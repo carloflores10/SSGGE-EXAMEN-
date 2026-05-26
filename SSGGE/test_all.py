@@ -25,6 +25,7 @@ if __name__ == "__main__":
         ("Ejercicio 2: Entrenamiento IA", os.path.join(base_path, "ejercicio2_entrenamiento/demo_entrenamiento.py")),
         ("Ejercicio 3: MCP - MiniSaaS", os.path.join(base_path, "ejercicio3_mcp/mini_saas_mcp.py")),
         ("Ejercicio 4: IA Agéntica", os.path.join(base_path, "ejercicio4_agente/ia_agentica.py")),
+        ("Ejercicio 5: RAG - ChromaDB", os.path.join(base_path, "ejercicio5_rag/rag_chromadb_demo.py")),
     ]
     
     print("INICIANDO PRUEBA GENERAL DEL EXAMEN...")
