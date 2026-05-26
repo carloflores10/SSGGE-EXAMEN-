@@ -1,0 +1,134 @@
+{"ts": 1779796215555, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.received", "payload": {"len": 4, "has_question": true}}
+{"ts": 1779796217697, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.ollama.ok", "payload": {"status": 200, "answer_len": 66}}
+{"ts": 1779796236489, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "page.loaded", "payload": {"href": "http://127.0.0.1:5012/", "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Trae/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36"}}
+{"ts": 1779796236504, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "three.renderer.ready", "payload": {"antialias": true, "dpr": 2}}
+{"ts": 1779796236508, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796241518, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "page.loaded", "payload": {"href": "http://127.0.0.1:5012/", "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Trae/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36"}}
+{"ts": 1779796241534, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "three.renderer.ready", "payload": {"antialias": true, "dpr": 2}}
+{"ts": 1779796241538, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796248742, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "page.loaded", "payload": {"href": "http://localhost:5012/", "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"}}
+{"ts": 1779796248765, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "three.renderer.ready", "payload": {"antialias": true, "dpr": 1}}
+{"ts": 1779796248775, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796254140, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "torus"}}
+{"ts": 1779796255306, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "sphere"}}
+{"ts": 1779796256023, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796256806, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "box"}}
+{"ts": 1779796257956, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "pyramid"}}
+{"ts": 1779796258805, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "hexagon"}}
+{"ts": 1779796269456, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": true}}
+{"ts": 1779796270213, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": false}}
+{"ts": 1779796270908, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": true}}
+{"ts": 1779796271720, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": false}}
+{"ts": 1779796272640, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Secure RAG", "isActive": true}}
+{"ts": 1779796273421, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Secure RAG", "isActive": false}}
+{"ts": 1779796274290, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.module.toggle", "payload": {"isActive": true}}
+{"ts": 1779796274290, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.start", "payload": {}}
+{"ts": 1779796277039, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "pyramid"}}
+{"ts": 1779796284172, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "chat.submit", "payload": {"length": 12, "from": "submit"}}
+{"ts": 1779796284190, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.received", "payload": {"len": 12, "has_question": true}}
+{"ts": 1779796284547, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.ollama.ok", "payload": {"status": 200, "answer_len": 24}}
+{"ts": 1779796284552, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "ask.response.meta", "payload": {"ok": true, "status": 200, "ms": 379}}
+{"ts": 1779796294254, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "chat.submit", "payload": {"length": 45, "from": "submit"}}
+{"ts": 1779796294263, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.received", "payload": {"len": 45, "has_question": true}}
+{"ts": 1779796296921, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.ollama.ok", "payload": {"status": 200, "answer_len": 725}}
+{"ts": 1779796296924, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "ask.response.meta", "payload": {"ok": true, "status": 200, "ms": 2669}}
+{"ts": 1779796311132, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "chat.submit", "payload": {"length": 20, "from": "submit"}}
+{"ts": 1779796311142, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.received", "payload": {"len": 20, "has_question": true}}
+{"ts": 1779796312007, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.ollama.ok", "payload": {"status": 200, "answer_len": 162}}
+{"ts": 1779796312012, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "ask.response.meta", "payload": {"ok": true, "status": 200, "ms": 879}}
+{"ts": 1779796320293, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "chat.submit", "payload": {"length": 11, "from": "submit"}}
+{"ts": 1779796320300, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.received", "payload": {"len": 11, "has_question": true}}
+{"ts": 1779796320731, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.ollama.ok", "payload": {"status": 200, "answer_len": 58}}
+{"ts": 1779796320733, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "ask.response.meta", "payload": {"ok": true, "status": 200, "ms": 439}}
+{"ts": 1779796326776, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "chat.submit", "payload": {"length": 18, "from": "submit"}}
+{"ts": 1779796326784, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.received", "payload": {"len": 18, "has_question": true}}
+{"ts": 1779796327830, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.ollama.ok", "payload": {"status": 200, "answer_len": 237}}
+{"ts": 1779796327836, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "ask.response.meta", "payload": {"ok": true, "status": 200, "ms": 1059}}
+{"ts": 1779796336762, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "chat.submit", "payload": {"length": 9, "from": "submit"}}
+{"ts": 1779796336770, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.received", "payload": {"len": 9, "has_question": true}}
+{"ts": 1779796338161, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.ollama.ok", "payload": {"status": 200, "answer_len": 289}}
+{"ts": 1779796338167, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "ask.response.meta", "payload": {"ok": true, "status": 200, "ms": 1403}}
+{"ts": 1779796346760, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "page.loaded", "payload": {"href": "http://localhost:5012/", "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"}}
+{"ts": 1779796346770, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "three.renderer.ready", "payload": {"antialias": true, "dpr": 1}}
+{"ts": 1779796346772, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796348481, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.start", "payload": {}}
+{"ts": 1779796355165, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "chat.submit", "payload": {"length": 30, "from": "submit"}}
+{"ts": 1779796355172, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.received", "payload": {"len": 30, "has_question": true}}
+{"ts": 1779796355819, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.ollama.ok", "payload": {"status": 200, "answer_len": 104}}
+{"ts": 1779796355823, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "ask.response.meta", "payload": {"ok": true, "status": 200, "ms": 656}}
+{"ts": 1779796360396, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.start", "payload": {}}
+{"ts": 1779796360525, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.stop", "payload": {}}
+{"ts": 1779796361133, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.start", "payload": {}}
+{"ts": 1779796363605, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "chat.submit", "payload": {"length": 36, "from": "submit"}}
+{"ts": 1779796363606, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.received", "payload": {"len": 36, "has_question": true}}
+{"ts": 1779796363812, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.start", "payload": {}}
+{"ts": 1779796364644, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "server", "event": "ask.ollama.ok", "payload": {"status": 200, "answer_len": 230}}
+{"ts": 1779796364649, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "ask.response.meta", "payload": {"ok": true, "status": 200, "ms": 1044}}
+{"ts": 1779796368879, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.module.toggle", "payload": {"isActive": true}}
+{"ts": 1779796368880, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.start", "payload": {}}
+{"ts": 1779796368882, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "window.error", "payload": {"message": "Uncaught InvalidStateError: Failed to execute 'start' on 'SpeechRecognition': recognition has already started.", "filename": "http://localhost:5012/", "lineno": 508, "colno": 29}}
+{"ts": 1779796371796, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": true}}
+{"ts": 1779796372545, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796373329, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Secure RAG", "isActive": true}}
+{"ts": 1779796374180, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796375545, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "sphere"}}
+{"ts": 1779796377180, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "sphere"}}
+{"ts": 1779796378544, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "box"}}
+{"ts": 1779796380180, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "box"}}
+{"ts": 1779796381544, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "torus"}}
+{"ts": 1779796383179, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "torus"}}
+{"ts": 1779796384544, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "pyramid"}}
+{"ts": 1779796386180, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "pyramid"}}
+{"ts": 1779796386478, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Secure RAG", "isActive": false}}
+{"ts": 1779796387545, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "hexagon"}}
+{"ts": 1779796389180, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "hexagon"}}
+{"ts": 1779796390544, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796391143, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Neural Link", "isActive": false}}
+{"ts": 1779796392179, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796393544, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "sphere"}}
+{"ts": 1779796395180, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "sphere"}}
+{"ts": 1779796396545, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "box"}}
+{"ts": 1779796397345, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796398179, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "box"}}
+{"ts": 1779796399261, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796399544, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "torus"}}
+{"ts": 1779796399867, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796400346, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "sphere"}}
+{"ts": 1779796400610, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Secure RAG", "isActive": true}}
+{"ts": 1779796401179, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "torus"}}
+{"ts": 1779796401890, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Neural Link", "isActive": true}}
+{"ts": 1779796402261, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "sphere"}}
+{"ts": 1779796402544, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "pyramid"}}
+{"ts": 1779796402866, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "sphere"}}
+{"ts": 1779796403074, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": false}}
+{"ts": 1779796403345, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "box"}}
+{"ts": 1779796403862, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.module.toggle", "payload": {"isActive": true}}
+{"ts": 1779796403862, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "voice.start", "payload": {}}
+{"ts": 1779796404180, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "pyramid"}}
+{"ts": 1779796405261, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "box"}}
+{"ts": 1779796405544, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "hexagon"}}
+{"ts": 1779796405867, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "box"}}
+{"ts": 1779796406346, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "torus"}}
+{"ts": 1779796407179, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "hexagon"}}
+{"ts": 1779796407894, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796408260, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "torus"}}
+{"ts": 1779796408544, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796408867, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "torus"}}
+{"ts": 1779796409346, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "pyramid"}}
+{"ts": 1779796409439, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "page.loaded", "payload": {"href": "http://localhost:5012/", "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"}}
+{"ts": 1779796409449, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "three.renderer.ready", "payload": {"antialias": true, "dpr": 1}}
+{"ts": 1779796409452, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796412045, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": true}}
+{"ts": 1779796415229, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": false}}
+{"ts": 1779796416180, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": true}}
+{"ts": 1779796416991, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "module.toggle", "payload": {"name": "Turbo Mode", "isActive": false}}
+{"ts": 1779796508370, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "page.loaded", "payload": {"href": "http://127.0.0.1:5012/", "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Trae/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36"}}
+{"ts": 1779796508386, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "three.renderer.ready", "payload": {"antialias": true, "dpr": 2}}
+{"ts": 1779796508388, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796513848, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "page.loaded", "payload": {"href": "http://localhost:5012/", "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"}}
+{"ts": 1779796513858, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "three.renderer.ready", "payload": {"antialias": true, "dpr": 1}}
+{"ts": 1779796513863, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}
+{"ts": 1779796520538, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "sphere"}}
+{"ts": 1779796538595, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "page.loaded", "payload": {"href": "http://localhost:5012/", "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"}}
+{"ts": 1779796538607, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "three.renderer.ready", "payload": {"antialias": true, "dpr": 1}}
+{"ts": 1779796538609, "sessionId": "flores-ia-not-working", "runId": "pre", "source": "client", "event": "shape.change.request", "payload": {"type": "octahedron"}}

@@ -1,0 +1,14 @@
+[
+    {
+        "prompt": "¿Cuál es la política de la empresa sobre el teletrabajo?",
+        "completion": "La política de la empresa establece que los empleados pueden teletrabajar hasta 3 días a la semana, previa coordinación con su responsable directo."
+    },
+    {
+        "prompt": "¿Cómo solicito vacaciones?",
+        "completion": "Para solicitar vacaciones, debes acceder al portal del empleado, sección 'Mi Tiempo', y enviar la solicitud con al menos 15 días de antelación."
+    },
+    {
+        "prompt": "¿Qué es el código azul en la oficina?",
+        "completion": "El 'Código Azul' es nuestro protocolo interno para indicar que hay café recién hecho en la cocina de la planta 2."
+    }
+]
